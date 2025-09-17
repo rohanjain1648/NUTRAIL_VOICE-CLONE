@@ -1,0 +1,13 @@
+{
+  "model_name": "grandma_voice_model",
+  "model_type": "coqui_xtts",
+  "speaker_wav_path": "processed_voice_samples\\sample_01_en.wav",
+  "language_support": [
+    "en"
+  ],
+  "created_at": "2025-09-17T17:57:21.816049",
+  "samples_used": 4,
+  "average_quality": 0.7,
+  "total_duration": 34.240045351473924,
+  "tts_model_name": "tts_models/multilingual/multi-dataset/xtts_v2"
+}

@@ -1,0 +1,34 @@
+# Web Framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+
+# Scheduling
+APScheduler==3.10.4
+
+# Text-to-Speech and Voice Processing
+TTS==0.22.0  # Coqui TTS
+pyttsx3==2.90  # Fallback TTS engine
+
+# Audio Processing
+librosa==0.10.1
+soundfile==0.12.1
+pyaudio==0.2.11
+
+# SMS and Voice Calls
+twilio==8.10.0
+
+# Database
+# sqlite3 is built-in Python module
+
+# Configuration and Data Processing
+PyYAML==6.0.1
+python-dotenv==1.0.0
+
+# Utilities
+requests==2.31.0
+numpy==1.24.3
+scipy==1.11.4
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0

@@ -1,0 +1,6 @@
+2025-09-17 12:03:04 - voice_reminder_system.core.logger - INFO - Logging initialized - Level: INFO, File: logs\voice_reminder_system.log
+2025-09-17 12:03:04 - __main__ - INFO - Starting Voice Reminder System...
+2025-09-17 12:03:04 - voice_reminder_system.core.config - INFO - Configuration saved to config.yaml
+2025-09-17 12:03:04 - __main__ - INFO - Configuration loaded successfully
+2025-09-17 12:03:04 - __main__ - INFO - Supported languages: ['en', 'hi', 'mwr']
+2025-09-17 12:03:04 - __main__ - INFO - Voice Reminder System initialized successfully

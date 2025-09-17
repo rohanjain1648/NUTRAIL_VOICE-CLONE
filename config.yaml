@@ -1,0 +1,18 @@
+emergency_contacts: []
+reminders: []
+system:
+  audio_output_device: default
+  log_level: INFO
+  retry_attempts: 3
+  retry_interval: 300
+twilio_settings:
+  account_sid: ''
+  auth_token: ''
+  phone_number: ''
+voice_settings:
+  model_path: models/user_voice.pth
+  quality_threshold: 0.8
+  supported_languages:
+  - en
+  - hi
+  - mwr
